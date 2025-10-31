@@ -1,0 +1,74 @@
+bootstrapped==0.0.2
+certifi @ file:///home/user/siraj/wheels/py12/project_deps/certifi-2025.8.3-py3-none-any.whl#sha256=f6c12493cfb1b06ba2ff328595af9350c65d6644968e5d3a2ffd78699af217a5
+charset-normalizer @ file:///home/user/siraj/wheels/py12/project_deps/charset_normalizer-3.4.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=1606f4a55c0fd363d754049cdf400175ee96c992b1f8018b993941f221221c5f
+contourpy @ file:///home/user/siraj/wheels/py12/project_deps/contourpy-1.3.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=4d00e655fcef08aba35ec9610536bfe90267d7ab5ba944f7032549c55a146da1
+cycler @ file:///home/user/siraj/wheels/py12/project_deps/cycler-0.12.1-py3-none-any.whl#sha256=85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30
+decorator @ file:///home/user/siraj/wheels/py12/project_deps/decorator-5.2.1-py3-none-any.whl#sha256=d316bb415a2d9e2d2b3abcc4084c6502fc09240e292cd76a76afc106a1c8e04a
+einops @ file:///home/user/siraj/wheels/py12/project_deps/einops-0.8.1-py3-none-any.whl#sha256=919387eb55330f5757c6bea9165c5ff5cfe63a642682ea788a6d472576d81737
+filelock @ file:///home/user/siraj/wheels/py12/project_deps/filelock-3.13.1-py3-none-any.whl#sha256=57dbda9b35157b05fb3e58ee91448612eb674172fab98ee235ccb0b5bee19a1c
+fonttools @ file:///home/user/siraj/wheels/py12/project_deps/fonttools-4.59.2-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl#sha256=738f31f23e0339785fd67652a94bc69ea49e413dfdb14dcb8c8ff383d249464e
+fsspec @ file:///home/user/siraj/wheels/py12/project_deps/fsspec-2024.6.1-py3-none-any.whl#sha256=3cb443f8bcd2efb31295a5b9fdb02aee81d8452c80d28f97a6d0959e6cee101e
+hf-xet==1.1.9
+huggingface-hub==0.34.4
+idna @ file:///home/user/siraj/wheels/py12/project_deps/idna-3.10-py3-none-any.whl#sha256=946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3
+imbalanced-learn==0.14.0
+imblearn==0.0
+Jinja2 @ file:///home/user/siraj/wheels/py12/project_deps/jinja2-3.1.6-py3-none-any.whl#sha256=85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67
+joblib==1.5.2
+kiwisolver @ file:///home/user/siraj/wheels/py12/project_deps/kiwisolver-1.4.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=f6008a4919fdbc0b0097089f67a1eb55d950ed7e90ce2cc3e640abadd2757a04
+lazy_loader @ file:///home/user/siraj/wheels/py12/project_deps/lazy_loader-0.4-py3-none-any.whl#sha256=342aa8e14d543a154047afb4ba8ef17f5563baad3fc610d7b15b213b0f119efc
+llvmlite==0.45.0
+MarkupSafe @ file:///home/user/siraj/wheels/py12/project_deps/MarkupSafe-3.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=e17c96c14e19278594aa4841ec148115f9c7615a47382ecb6b82bd8fea3ab0c8
+matplotlib @ file:///home/user/siraj/wheels/py12/project_deps/matplotlib-3.10.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=56cd2d20842f58c03d2d6e6c1f1cf5548ad6f66b91e1e48f814e4fb5abd1cb95
+mne @ file:///home/user/siraj/wheels/py12/project_deps/mne-1.10.1-py3-none-any.whl#sha256=8dbb9b0f08dd014c04478e78faab771258a78409a9fefa06a4bf5e1a350ff33d
+mne-bids @ file:///home/user/siraj/wheels/py12/project_deps/mne_bids-0.16.0-py3-none-any.whl#sha256=e7f24e6b3536049616addbe4c2d33547775aecec1531ce1607103c829f3ec3c8
+mpmath @ file:///home/user/siraj/wheels/py12/project_deps/mpmath-1.3.0-py3-none-any.whl#sha256=a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c
+networkx @ file:///home/user/siraj/wheels/py12/project_deps/networkx-3.3-py3-none-any.whl#sha256=28575580c6ebdaf4505b22c6256a2b9de86b316dc63ba9e93abde3d78dfdbcf2
+numba==0.62.0
+numpy @ file:///home/user/siraj/wheels/py12/project_deps/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cufft-cu12==11.3.3.83
+nvidia-cufile-cu12==1.13.1.3
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+nvidia-cusparselt-cu12==0.7.1
+nvidia-nccl-cu12==2.27.3
+nvidia-nvjitlink-cu12==12.8.93
+nvidia-nvtx-cu12==12.8.90
+packaging @ file:///home/user/siraj/wheels/py12/project_deps/packaging-25.0-py3-none-any.whl#sha256=29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484
+pandas @ file:///home/user/siraj/wheels/py12/project_deps/pandas-2.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=96d31a6b4354e3b9b8a2c848af75d31da390657e3ac6f30c05c82068b9ed79b9
+patsy==1.0.1
+pillow @ file:///home/user/siraj/wheels/py12/project_deps/pillow-11.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=676b2815362456b5b3216b4fd5bd89d362100dc6f4945154ff172e206a22c024
+platformdirs @ file:///home/user/siraj/wheels/py12/project_deps/platformdirs-4.4.0-py3-none-any.whl#sha256=abd01743f24e5287cd7a5db3752faf1a2d65353f38ec26d98e25a6db65958c85
+pooch @ file:///home/user/siraj/wheels/py12/project_deps/pooch-1.8.2-py3-none-any.whl#sha256=3529a57096f7198778a5ceefd5ac3ef0e4d06a6ddaf9fc2d609b806f25302c47
+pyparsing @ file:///home/user/siraj/wheels/py12/project_deps/pyparsing-3.2.3-py3-none-any.whl#sha256=a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf
+python-dateutil @ file:///home/user/siraj/wheels/py12/project_deps/python_dateutil-2.9.0.post0-py2.py3-none-any.whl#sha256=a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
+pytz==2025.2
+PyWavelets==1.9.0
+PyYAML==6.0.2
+requests @ file:///home/user/siraj/wheels/py12/project_deps/requests-2.32.5-py3-none-any.whl#sha256=2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6
+safetensors==0.6.2
+scikit-learn @ file:///home/user/siraj/wheels/py12/project_deps/scikit_learn-1.7.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=e5bf3d930aee75a65478df91ac1225ff89cd28e9ac7bd1196853a9229b6adb0b
+scipy @ file:///home/user/siraj/wheels/py12/project_deps/scipy-1.16.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=f965bbf3235b01c776115ab18f092a95aa74c271a52577bcb0563e85738fd618
+seaborn @ file:///home/user/siraj/wheels/py12/project_deps/seaborn-0.13.2-py3-none-any.whl#sha256=636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987
+setuptools==80.9.0
+six @ file:///home/user/siraj/wheels/py12/project_deps/six-1.17.0-py2.py3-none-any.whl#sha256=4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274
+ssqueezepy==0.6.6
+statsmodels==0.14.5
+sympy==1.14.0
+threadpoolctl==3.6.0
+timm==1.0.19
+torch==2.8.0
+torchaudio @ file:///home/user/siraj/wheels/py12/project_deps/torchaudio-2.8.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=93a8583f280fe83ba021aa713319381ea71362cc87b67ee38e97a43cb2254aee
+torchvision @ file:///home/user/siraj/wheels/py12/project_deps/torchvision-0.23.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=4e7d31c43bc7cbecbb1a5652ac0106b436aa66e26437585fc2c4b2cf04d6014c
+tqdm @ file:///home/user/siraj/wheels/py12/project_deps/tqdm-4.67.1-py3-none-any.whl#sha256=26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2
+triton==3.4.0
+typing_extensions @ file:///home/user/siraj/wheels/py12/project_deps/typing_extensions-4.12.2-py3-none-any.whl#sha256=04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d
+tzdata==2025.2
+urllib3 @ file:///home/user/siraj/wheels/py12/project_deps/urllib3-2.5.0-py3-none-any.whl#sha256=e6b01673c0fa6a13e374b50871808eb3bf7046c4b125b216f6bf1cc604cff0dc
+wheel==0.45.1
